@@ -10,8 +10,6 @@
 		"block.ChestRendererMixin",
 		"block.ChestRendererXmasAccessor",
 		"block.HangingSignRendererMixin",
-		"block.LevelRendererCrackTessMixin",
-		"block.NeoLevelRendererCrackMixin",
 		"block.PistonHeadRendererCacheMixin",
 		"block.PistonMovingBlockEntityShapeMixin",
 		"block.SignRendererInvoker",
